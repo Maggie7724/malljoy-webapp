@@ -1,0 +1,16 @@
+{
+  "mock": 8,
+  "verified": 0,
+  "pendingInFrontend": 0,
+  "historical": 0,
+  "approved": 0,
+  "mapNodes": 0,
+  "mapEdges": 0,
+  "statusLabels": {
+    "verified": "已核实",
+    "pending": "待核实",
+    "mock": "模拟数据",
+    "historical": "历史信息"
+  },
+  "guards": "passed"
+}

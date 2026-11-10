@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "fieldsByKind": {
+    "Store": { "unit": "nullableString", "openingHours": "nullableString", "coordinates": "coordinates" },
+    "Floor": { "level": "nullableNumber", "mapAssetUrl": "nullableString" },
+    "Facility": { "description": "nullableString", "coordinates": "coordinates" },
+    "Event": { "description": "nullableString", "startsAt": "nullableTimestamp", "endsAt": "nullableTimestamp", "coordinates": "coordinates" },
+    "MallInformation": { "address": "nullableString", "openingHours": "nullableString", "coordinates": "coordinates" },
+    "TransportInformation": { "station": "nullableString", "line": "nullableString", "exit": "nullableString", "coordinates": "coordinates" },
+    "RouteNode": { "coordinates": "coordinates" },
+    "RouteEdge": { "fromNodeId": "string", "toNodeId": "string", "distanceMeters": "nullableNonnegativeNumber", "accessible": "nullableBoolean" }
+  }
+}

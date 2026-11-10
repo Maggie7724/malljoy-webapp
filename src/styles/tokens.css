@@ -1,0 +1,75 @@
+/* 品牌唯一来源：界面中使用语义变量，不在页面重复写颜色。
+ * 原始品牌图、商户概念插画保留各自绘画颜色，不参与 UI token 替换。 */
+:root {
+  --brand-orange: #f46b35;
+  --mint-green: #60cdb8;
+  --cloud-white: #f8faf9;
+  --charcoal: #2d3338;
+  --secondary-text: #6f747a;
+  --pale-mint: #eef8f4;
+  --soft-orange: #fdede5;
+
+  --surface: #ffffff;
+  --surface-muted: #f1f4f2;
+  --canvas: #edefef;
+  --text-primary: var(--charcoal);
+  /* 原始辅助色在浅橙／浅薄荷底上不足 4.5:1，正文使用加深的语义色。 */
+  --text-secondary: #62686e;
+  --text-orange: #ad3f17;
+  --text-mint: #23685b;
+  --on-orange: #281a14;
+  --border: #e1e7e3;
+  --border-mint: #a6dccf;
+  --orange-hover: #ef7b4d;
+  --orange-pressed: #e65f2a;
+  --focus: #237b6a;
+  --error: #a12f22;
+  --transparent: transparent;
+  --shadow-color: #2d33380a;
+  --shadow-strong-color: #2d333815;
+  --nav-surface: #fffffff5;
+  --image-badge-surface: #ffffffee;
+
+  --font-ui: "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+  --text-xs: 0.6875rem;
+  --text-sm: 0.75rem;
+  --text-body: 0.875rem;
+  --text-base: 1rem;
+  --text-card: 1.125rem;
+  --text-section: 1.25rem;
+  --text-title: clamp(1.625rem, 5.6vw, 2.125rem);
+  --leading-body: 1.7;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --shadow-card: 0 6px 22px var(--shadow-color);
+  --shadow-raised: 0 10px 30px var(--shadow-strong-color);
+  --touch-target: 44px;
+  --page-width: 1080px;
+  --page-gutter: 20px;
+  --nav-height: 72px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --transition-ui: 160ms ease;
+}
+
+/* Tailwind 工具类与手写 CSS 共用同一份设计变量。 */
+@theme inline {
+  --color-brand: var(--brand-orange);
+  --color-mint: var(--mint-green);
+  --color-cloud: var(--cloud-white);
+  --color-ink: var(--text-primary);
+  --color-secondary: var(--text-secondary);
+  --color-pale-mint: var(--pale-mint);
+  --color-soft-orange: var(--soft-orange);
+  --font-sans: var(--font-ui);
+}

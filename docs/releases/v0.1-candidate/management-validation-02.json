@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-10",
+  "supersedes": "management-validation.json (initial check before artifact-hashes.json existed; prior report retained)",
+  "markdownFilesChecked": 17,
+  "localLinksChecked": 82,
+  "evidenceIds": [
+    "EVD-20261110-001",
+    "EVD-20261110-002",
+    "EVD-20261110-003",
+    "EVD-20261110-004",
+    "EVD-20261110-005",
+    "EVD-20261110-006",
+    "EVD-20261110-007"
+  ],
+  "sourceFilesUnchanged": 35,
+  "archiveArtifactsVerified": 25,
+  "errors": [],
+  "status": "passed",
+  "browserRerun": "Not Tested",
+  "userTesting": "Not Tested"
+}

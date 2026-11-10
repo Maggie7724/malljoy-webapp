@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "id": "superbrand-cn",
+      "source_url": "https://www.superbrandmall.com/cn",
+      "robots_status": "unknown_tls_error",
+      "terms_status": "unknown_not_read",
+      "reuse_permission_status": "unknown",
+      "automationAllowed": false,
+      "publicationAllowed": false,
+      "authorizationEvidence": null
+    },
+    {
+      "id": "superbrand-en",
+      "source_url": "https://www.superbrandmall.com/en",
+      "robots_status": "unknown_tls_error",
+      "terms_status": "unknown_not_read",
+      "reuse_permission_status": "unknown",
+      "automationAllowed": false,
+      "publicationAllowed": false,
+      "authorizationEvidence": null
+    },
+    {
+      "id": "superbrand-contact",
+      "source_url": "https://www.superbrandmall.com/cn/contact-us",
+      "robots_status": "unknown_tls_error",
+      "terms_status": "unknown_not_read",
+      "reuse_permission_status": "unknown",
+      "automationAllowed": false,
+      "publicationAllowed": false,
+      "authorizationEvidence": null
+    },
+    {
+      "id": "superbrand-map",
+      "source_url": "https://www.superbrandmall.com/en/map",
+      "robots_status": "unknown_tls_error",
+      "terms_status": "unknown_not_read",
+      "reuse_permission_status": "unknown",
+      "automationAllowed": false,
+      "publicationAllowed": false,
+      "authorizationEvidence": null
+    },
+    {
+      "id": "uniqlo-shop015",
+      "source_url": "https://www.uniqlo.com/cn/shop/shop015.html",
+      "robots_status": "unknown_tls_error",
+      "terms_status": "unknown_not_read",
+      "reuse_permission_status": "unknown",
+      "automationAllowed": false,
+      "publicationAllowed": false,
+      "authorizationEvidence": null
+    }
+  ]
+}

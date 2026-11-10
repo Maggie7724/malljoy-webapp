@@ -1,0 +1,177 @@
+[
+  {
+    "path": "src/App.tsx",
+    "sha256": "2128BFD716BA60C6C23B4374E115EEDC16411EF0D75D6183C08168332A677BFD",
+    "bytes": 1381
+  },
+  {
+    "path": "src/main.tsx",
+    "sha256": "69529E11CEF9B50F4703E9203C563D535319BADBFDF0E102ABD60BF133D5C341",
+    "bytes": 333
+  },
+  {
+    "path": "src/vite-env.d.ts",
+    "sha256": "65996936FBB042915F7B74A200FCDDE7E410F32A669B1AB9597CFAA4B0FADDB5",
+    "bytes": 38
+  },
+  {
+    "path": "src/components/home/QuickExplore.tsx",
+    "sha256": "F28B83F67D04C075C214DF6B8CE5FBF49376150834658A2AD4B9B61D1173B5B9",
+    "bytes": 1392
+  },
+  {
+    "path": "src/components/journey/JourneyCard.tsx",
+    "sha256": "6FCB2DD943AF52726165D23D180538BC61F5242A1AF8D361584A4EAD110757E4",
+    "bytes": 1309
+  },
+  {
+    "path": "src/components/journey/PreferenceGroup.tsx",
+    "sha256": "9B7805C1C4DC7862D5D335306621884FC47AA4C6CB85E1714FFB873F43498794",
+    "bytes": 1487
+  },
+  {
+    "path": "src/components/journey/RouteTeaser.tsx",
+    "sha256": "8DFDF55E7FD7601276F9AB250EF6492CAFC97216617EA3EB6BF98CCA4CA7FF11",
+    "bytes": 754
+  },
+  {
+    "path": "src/components/layout/AppLayout.tsx",
+    "sha256": "63BF9571797C7531EB04CD6E8EEB687DC23C5DE7334E8017D1000CAF13FD8F6C",
+    "bytes": 2218
+  },
+  {
+    "path": "src/components/ui/Artwork.tsx",
+    "sha256": "A7EC29744EE4F25A77743DA213457B4CD15D40AB2827E54F923A36346E18D4F9",
+    "bytes": 6536
+  },
+  {
+    "path": "src/components/ui/BrandMark.tsx",
+    "sha256": "DE0D68B0712238A40EF016909CE219CC0935F5E5B8F726DC0ADCA3E1F068E510",
+    "bytes": 272
+  },
+  {
+    "path": "src/components/ui/Common.tsx",
+    "sha256": "93EC0CB295DC314572B4598E559B9DB51F1DEF75923AACEF50B47B76488E9A98",
+    "bytes": 2019
+  },
+  {
+    "path": "src/data/demo.ts",
+    "sha256": "AFB7A715E081B12AEF7D4664FBE37035ABCD7D660524C4484423BFD8C78C00AA",
+    "bytes": 2153
+  },
+  {
+    "path": "src/pages/DiscoverPage.tsx",
+    "sha256": "CB34F229458A76D457519F9AA9A51DD9F46CAC86735B1A4D438CC70DC36653CE",
+    "bytes": 1393
+  },
+  {
+    "path": "src/pages/EventsPage.tsx",
+    "sha256": "F6BF94BAEDC32F89C5569F97A5E2A4F8D542009B246BBADD994F2CB4DB80A4FA",
+    "bytes": 1450
+  },
+  {
+    "path": "src/pages/FacilitiesPage.tsx",
+    "sha256": "78F9815AFD5E74626BB33271294007E6D7D915204D205207F2F4476AAC047B2D",
+    "bytes": 2129
+  },
+  {
+    "path": "src/pages/GuidePage.tsx",
+    "sha256": "FDE8901C933646D85D2B7716602D63C4DCCEB7E7BA1E436424B4F72C68AC22AB",
+    "bytes": 1503
+  },
+  {
+    "path": "src/pages/HomePage.tsx",
+    "sha256": "CF1C4E5BCC8C364DEE23412BC69BD59872EC384534B6C1491D8EBC6B5C4C7014",
+    "bytes": 1717
+  },
+  {
+    "path": "src/pages/NotFoundPage.tsx",
+    "sha256": "0414461F9FB1D07FB6C762405CD365DC4EC7F4FFFDB4752395798732E1B45487",
+    "bytes": 474
+  },
+  {
+    "path": "src/pages/PlaceDetailPage.tsx",
+    "sha256": "1AC1A5AEA2D667EABC9A31B898B33D2F393B2EA48438EED5D0EDA3F839A3E91B",
+    "bytes": 1557
+  },
+  {
+    "path": "src/pages/PlanPage.tsx",
+    "sha256": "AB7CC2D92C3629E960035266F1A907DF7E6545C0D2922E009BDE73D4DA2859B2",
+    "bytes": 5022
+  },
+  {
+    "path": "src/pages/ProfilePage.tsx",
+    "sha256": "CC412CA870A90B1FF4D00B21BD9C085E6F3A982E39B504F266D1B80846E9B77A",
+    "bytes": 1333
+  },
+  {
+    "path": "src/pages/RoutePage.tsx",
+    "sha256": "D0DF48CDAA59D26871D5124B414011FF0D2110610210326F3EC2FDB4D2091FF3",
+    "bytes": 1432
+  },
+  {
+    "path": "src/pages/SearchPage.tsx",
+    "sha256": "F421263053CC1AE28C4B78D77DB6927FFACFBA51E3CEEECC212CD6CFA3514E50",
+    "bytes": 3089
+  },
+  {
+    "path": "src/styles/index.css",
+    "sha256": "0AA6F45777D0DD2E679F4EE20CCB39177BE8164FB5A416EC6F0D63181BD6BE02",
+    "bytes": 25685
+  },
+  {
+    "path": "src/styles/tokens.css",
+    "sha256": "DF5F9AC163677BB2AAE85B45964FED381735672D991872C8DD2FA55D65A110F2",
+    "bytes": 2186
+  },
+  {
+    "path": "src/types/index.ts",
+    "sha256": "F7EAAF9A4590C13A5145B1DFDF5981D91E38ECEEBBE97A840A534F3D4A77CE51",
+    "bytes": 445
+  },
+  {
+    "path": "public/favicon.svg",
+    "sha256": "DE996DD7198BDCD7AC9F0216B051DB5FB9C1BE2BE38D1D5A27FF9F3CA1366B17",
+    "bytes": 295
+  },
+  {
+    "path": "public/brand/malljoy-app-icon.png",
+    "sha256": "4EDA200696A19FAE22C46ED9AFD4795DCD2D6F7CB9D8BE817E3AA8ED525491B6",
+    "bytes": 1109852
+  },
+  {
+    "path": "public/brand/malljoy-assistant.png",
+    "sha256": "C5378DD897CA019355E659D6285AE2B5FC4C8F8E26D7D6BB06CB09E2A7662030",
+    "bytes": 1496124
+  },
+  {
+    "path": "index.html",
+    "sha256": "5AF3D544DB4205AD24A4BC3453BEDD7BD26ADB6F031F25DC6334913D1BFBACD7",
+    "bytes": 719
+  },
+  {
+    "path": "package.json",
+    "sha256": "9A56451177859C27C5BD352777EB7070B0910AFF323CC63D578BD7361F603170",
+    "bytes": 683
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "D1566618796AA5BF16B1B1CD740DB4DA5FDBB0DB37DB94BFA11ACFF5217F96BA",
+    "bytes": 59132
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "F6DB7819D62E3D000BA7CD0D0B845066F1089E10EA93613C43D3F870E86C612A",
+    "bytes": 481
+  },
+  {
+    "path": "vite.config.ts",
+    "sha256": "73195E09F9928D3DC84D7E004D88338343F259ED0BBC27A7D4009C2988D99B29",
+    "bytes": 193
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "2104C9C1503273593CCC0D3CAD31030EC8BEC220C1F4EBFB15F88D0E34E3498D",
+    "bytes": 75
+  }
+]

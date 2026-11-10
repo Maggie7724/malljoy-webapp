@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-10",
+  "dateTimezone": "Asia/Shanghai",
+  "startedAtUtc": "2026-11-10T06:58:15.8156401Z",
+  "completedAtUtc": "2026-11-10T06:58:22.2589603Z",
+  "node": "v24.22.1",
+  "npm": "12.2.2",
+  "branch": "feat/malljoy-mvp",
+  "baseCommit": "bfae2de1392b1693ebe3cd68a6242b1bfeef9b9c",
+  "applicationCommit": "UNCOMMITTED",
+  "typecheckExitCode": 0,
+  "buildExitCode": 0,
+  "browserRerun": "Not Tested",
+  "participantTesting": "Not Tested",
+  "scope": "Existing installed dependencies; no clean npm ci performed; no source modifications"
+}
