@@ -1241,3 +1241,73 @@ input:focus-visible {
     animation: none !important;
   }
 }
+
+.visitor-facilities {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-2);
+  margin-block: var(--space-4);
+}
+.visitor-facilities .facility-card {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-1);
+  min-height: 82px;
+  font-size: var(--text-sm);
+  text-align: center;
+}
+.visitor-facilities .quick-icon {
+  width: 36px;
+  height: 36px;
+}
+.visitor-card, .visitor-list {
+  display: grid;
+  align-content: start;
+  gap: var(--space-3);
+}
+.visitor-card > button { justify-self: start; }
+.visitor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+.visitor-panel { margin-block: var(--space-3); }
+.visitor-panel details { margin-block: var(--space-2); }
+.visitor-panel summary { cursor: pointer; }
+.visitor-filter, .visitor-panel label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+.visitor-check {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+  min-height: var(--touch-target);
+}
+.visitor-filter select, .visitor-panel select {
+  max-width: 100%;
+  min-height: var(--touch-target);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  padding-inline: var(--space-2);
+}
+.visitor-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.visitor-steps {
+  list-style: decimal;
+  padding-inline-start: var(--space-6);
+}
+.visitor-steps > li { margin-block: var(--space-3); }
+.visitor-actions button:disabled { opacity: 0.6; cursor: default; }

@@ -1,3 +1,4 @@
+import FavoriteButton from "../components/journey/FavoriteButton";
 import { useSearchParams } from "react-router";
 import { DemoNotice, PageHeading, PlaceCard } from "../components/ui/Common";
 import { mallRepository } from "../data/repository";
@@ -29,7 +30,10 @@ export default function DiscoverPage() {
       </div>
       <div className="place-grid">
         {mallRepository.searchPlaceCards("", category).map((place) => (
-          <PlaceCard key={place.id} place={place} />
+          <div className="visitor-card" key={place.id}>
+            <PlaceCard place={place} />
+            <FavoriteButton id={place.id} name={place.name} />
+          </div>
         ))}
       </div>
       <DemoNotice>

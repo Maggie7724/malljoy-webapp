@@ -1,3 +1,6 @@
+import { places } from "../data/demo";
+import { addStops, useJourney } from "../data/journeyStorage";
+import { recommend } from "../data/visitorJourney";
 import { useState, type FormEvent } from "react";
 import { ArrowRight, Check, RotateCcw, SlidersHorizontal } from "lucide-react";
 import { Link } from "react-router";
@@ -18,6 +21,10 @@ export default function PlanPage() {
   ]);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
+
+  const { stops } = useJourney();
+  const suggested = submitted ? recommend(duration, selectedInterests, companion) : [];
+  const saved = suggested.length > 0 && suggested.every(({ id }) => stops.some((stop) => stop.id === id));
 
   function reset() {
     setDuration("1 小时");
@@ -46,7 +53,7 @@ export default function PlanPage() {
       />
       <DemoNotice>
         开发阶段 ·
-        当前仅为偏好输入原型，不生成个性化路线。推荐引擎、真实地点匹配与导航尚未接入。
+        推荐按你的偏好筛选模拟店铺，停留和步行用时均为演示估算。
       </DemoNotice>
       <form
         className="plan-form"
@@ -59,7 +66,7 @@ export default function PlanPage() {
         <div className="form-intro">
           <SlidersHorizontal size={19} />
           <span>按照你的节奏，选一选</span>
-          <span className="pill">不上传、不保存</span>
+          <span className="pill">偏好仅在当前页</span>
         </div>
         <PreferenceGroup
           name="duration"
@@ -94,7 +101,7 @@ export default function PlanPage() {
         )}
         <div className="form-actions">
           <button type="submit" className="primary-button">
-            预览我的偏好 <ArrowRight size={18} />
+            生成推荐行程 <ArrowRight size={18} />
           </button>
           <button type="button" className="secondary-button" onClick={reset}>
             <RotateCcw size={16} /> 重置
@@ -129,9 +136,19 @@ export default function PlanPage() {
               <dd>{companion}</dd>
             </div>
           </dl>
-          <p>
-            偏好预览已完成，尚未生成路线。你可以继续修改，或浏览下方独立的固定演示路线。
-          </p>
+          <h3>推荐停留顺序</h3>
+          <p>预计约 {suggested.reduce((total, stop) => total + stop.minutes + 3, 0)} 分钟（演示估算）</p>
+          <ol className="visitor-steps">
+            {suggested.map((stop) => <li key={stop.id}>
+              <Link className="text-link" to={`/places/${stop.id}`}>{places.find((place) => place.id === stop.id)?.name}</Link>
+              <p>{stop.reason} · 建议停留 {stop.minutes} 分钟</p>
+            </li>)}
+          </ol>
+          <div className="visitor-actions">
+            <button className="primary-button" type="button" disabled={saved}
+              onClick={() => addStops(suggested.map(({ id }) => id))}>{saved ? "已保存" : "保存到我的行程"}</button>
+            <Link className="secondary-button" to="/profile">查看我的行程</Link>
+          </div>
           <Link className="text-link" to="/discover">
             先去浏览演示店铺 <ArrowRight size={16} />
           </Link>

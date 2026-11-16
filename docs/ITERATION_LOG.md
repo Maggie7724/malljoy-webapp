@@ -36,3 +36,11 @@ Status 可用：Planned / In Progress / Implemented - Awaiting Validation / Engi
 | Version | Date | Original Assumption | Evidence ID | Findings | Decision | Implementation | Validation | Owner | Status | Git Commit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 待填 | 待填 | Assumption：待验证的具体说法 | 无 / 真实 ID + 原始材料链接 | 观察与解释分开写 | DEC-ID 或待决策 | 文件／PR／范围 | TEST-ID、命令与结果；未做填 Not Tested | 待本人认领 | Planned | 无 / 经授权后真实完整 Hash |
+
+## 游客行程体验迭代
+
+- Assumption：从设施点位直接进入路线可减少初访者在页面间切换。
+- Evidence：ENT303TC Assessment 1 第 2、5 页；报告引用 EV-A49、EV-A51、EV-A52，本仓库登记及原始材料待补。
+- Decision：见 DECISION_LOG 的游客行程体验条目。
+- 实现：便民设施、模拟路线、规则推荐、本地收藏和行程。
+- 工程验证：npm.cmd run typecheck 和 npm.cmd run build；现场路线与用户验收 Not Tested。

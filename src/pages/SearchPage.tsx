@@ -1,13 +1,14 @@
 import { Search, SearchX, X } from "lucide-react";
 import { Link, useSearchParams } from "react-router";
 import { DemoNotice, PageHeading, PlaceCard } from "../components/ui/Common";
+import { facilityKinds } from "../data/visitorJourney";
 import { mallRepository } from "../data/repository";
 
 export default function SearchPage() {
   const [params, setParams] = useSearchParams();
   const query = params.get("q") ?? "";
   const matches = mallRepository.searchPlaceCards(query);
-  const facilities = mallRepository.getFacilityCards();
+  const facilities = facilityKinds.filter(([id]) => id !== "all").map(([id, name]) => ({ id, name }));
   const facilityMatches = query.trim()
     ? facilities.filter((item) => item.name.includes(query.trim()))
     : [];
@@ -47,7 +48,7 @@ export default function SearchPage() {
       </form>
       <div className="search-hints">
         <span>试试搜索</span>
-        {["咖啡", "植物", "艺术", "洗手间"].map((word) => (
+        {["咖啡", "植物", "艺术", "行李寄存"].map((word) => (
           <button
             key={word}
             onClick={() => setParams({ q: word }, { replace: true })}

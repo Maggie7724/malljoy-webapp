@@ -14,21 +14,25 @@ export default function GuidePage() {
       <div className="guide-preview">
         <MallArtwork />
         <span className="pill">
-          <Map size={14} /> 导览功能筹备中
+          <Map size={14} /> 模拟找路体验
         </span>
       </div>
       <DemoNotice>
-        这是概念插画，非真实楼层地图。尚未接入室内定位或路径规划，请以商场现场导视为准。
+        这是概念插画，非真实楼层地图。当前提供模拟分步路线，尚未接入室内定位，请以商场现场导视为准。
       </DemoNotice>
       <div className="info-panel">
         <h2>从这里开始探索</h2>
         <p>
-          第一版可以查看示例店铺与主题路线。真实导览将在取得官方楼层图、店铺坐标及通行数据后开发。
+          从店铺或设施详情点击「怎么去」，选择起点查看模拟路线。
         </p>
         <Link className="info-row" to="/search">
           <span>
             <Search size={18} /> 搜索示例目的地
           </span>
+          <ArrowUpRight size={18} />
+        </Link>
+        <Link className="info-row" to="/facilities">
+          <span><MapPin size={18} /> 查找便民设施</span>
           <ArrowUpRight size={18} />
         </Link>
         <Link className="info-row" to="/routes/leisure">

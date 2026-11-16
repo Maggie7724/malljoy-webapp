@@ -10,6 +10,7 @@ import PlaceDetailPage from "./pages/PlaceDetailPage";
 import RoutePage from "./pages/RoutePage";
 import ProfilePage from "./pages/ProfilePage";
 import NotFoundPage from "./pages/NotFoundPage";
+import DirectionsPage from "./pages/DirectionsPage";
 import PlanPage from "./pages/PlanPage";
 
 export default function App() {
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="places/:id" element={<PlaceDetailPage />} />
         <Route path="routes/leisure" element={<RoutePage />} />
         <Route path="profile" element={<ProfilePage />} />
+        <Route path="directions" element={<DirectionsPage />} />
         <Route path="plan" element={<PlanPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>

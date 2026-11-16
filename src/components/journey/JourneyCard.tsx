@@ -6,7 +6,7 @@ export default function JourneyCard() {
     <section className="journey-card" aria-labelledby="journey-title">
       <div className="journey-copy">
         <span className="journey-kicker">
-          <Sparkles size={15} /> 悦逛探索助手 <span>偏好原型</span>
+          <Sparkles size={15} /> 悦逛探索助手 <span>演示推荐</span>
         </span>
         <h2 id="journey-title">
           为你定制
@@ -22,7 +22,7 @@ export default function JourneyCard() {
           开始规划我的旅程 <ArrowRight size={18} />
         </Link>
         <span className="journey-disclaimer">
-          当前可体验偏好输入，推荐引擎开发中
+          选择偏好，生成可保存的示例行程
         </span>
       </div>
       <figure className="assistant-figure">
