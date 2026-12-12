@@ -44,3 +44,6 @@ Status 可用：Planned / In Progress / Implemented - Awaiting Validation / Engi
 - Decision：见 DECISION_LOG 的游客行程体验条目。
 - 实现：便民设施、模拟路线、规则推荐、本地收藏和行程。
 - 工程验证：npm.cmd run typecheck 和 npm.cmd run build；现场路线与用户验收 Not Tested。
+
+## MJ-3D · 2026-12-12
+假设导览内搜索与对话可减少找店步骤。依据见 EVIDENCE_REGISTER.md 的 MJ-3D。保留游客行程入口，用户测试待做。运行 npm.cmd run dev 后访问 /guide。
