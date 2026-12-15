@@ -47,3 +47,6 @@ Status 可用：Planned / In Progress / Implemented - Awaiting Validation / Engi
 
 ## MJ-3D · 2026-12-12
 假设导览内搜索与对话可减少找店步骤。依据见 EVIDENCE_REGISTER.md 的 MJ-3D。保留游客行程入口，用户测试待做。运行 npm.cmd run dev 后访问 /guide。
+
+## 无锡双商场导览 · feat/wuxi-guide
+需求来自项目方本次指示。Assumption：同页切换便于比较。采用独立规划演示，未接入实时定位。Windows，Node v24.15.0，npm.cmd run typecheck 和 npm.cmd run build 通过。Chrome 390×844 验证上海切换无锡、打开两点导航、刷新保留无锡、切回上海。用户价值 Not Tested。无锡 HTML SHA256 992142C7E39FC88D0F9239E7613CF46E389F7063AA8D5C767E48A8F969ABA795，GuidePage SHA256 B8208E9E8AFFCD93CFD9D7BF3E1E1DE7EEEE3FDB2B45ABC55BFB76EE6414F920。
