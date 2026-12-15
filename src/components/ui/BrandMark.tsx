@@ -3,7 +3,7 @@ export default function BrandMark() {
   return (
     <img
       className="brand-mark"
-      src="/brand/malljoy-app-icon.png"
+      src={`${import.meta.env.BASE_URL}brand/malljoy-app-icon.png`}
       width="52"
       height="52"
       alt=""

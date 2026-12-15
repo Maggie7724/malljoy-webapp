@@ -87,3 +87,7 @@
 
 ## 无锡双商场导览
 为保留原上海体验，沿用 iframe 嵌入独立静态页面，通过查询参数选择商场。仅选中时加载无锡，隐藏上海专属链接。后续更新须同步替换 public/HAPPYMALL.html。
+
+## 2026-12-15 · GitHub Pages 静态发布
+
+为在现有 /malljoy-webapp/ 网址公开最新演示，采用 Vite base 配置与 HashRouter，避免静态服务不支持前端路由刷新。使用 Actions 从 main 构建 dist，源码经独立分支与 PR 集成。相对于分支直接托管源码，此方案执行真正的 React 构建并保留类型检查。原上海／无锡 iframe HTML 保持原样；演示数据限制继续有效。

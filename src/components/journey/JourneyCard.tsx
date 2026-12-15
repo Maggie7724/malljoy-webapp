@@ -27,7 +27,7 @@ export default function JourneyCard() {
       </div>
       <figure className="assistant-figure">
         <img
-          src="/brand/malljoy-assistant.png"
+          src={`${import.meta.env.BASE_URL}brand/malljoy-assistant.png`}
           width="1254"
           height="1254"
           alt="悦逛 AI 形象：带着橙色定位标记、手持地图的微笑伙伴"

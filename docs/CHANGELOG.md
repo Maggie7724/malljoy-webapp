@@ -70,3 +70,7 @@ v0.2–v0.5 均未完成，请查看 [未来路线](ROADMAP.md)，不得提前�
 
 ## 待合并 · 无锡 HAPPYMALL 导览
 运行 npm.cmd run dev，打开导览 → 无锡 HAPPYMALL，或访问 /guide?mall=wuxi。支持楼层、模拟热力、推荐游览和两点导航。上海仍为默认入口。
+
+## GitHub Pages 部署适配 — 2026-12-15
+
+基于 feat/wuxi-guide（541fec6052bc61b6ea73cea80e36439d55a67ccb）部署最新上海／无锡导览。配置 /malljoy-webapp/ 资源前缀、HashRouter 及品牌图片 BASE_URL，支持静态托管刷新子页面。新增 main 自动构建发布与手动运行工作流。本机 typecheck / build 通过；公网状态见 releases/pages-20261215/RELEASE.md。

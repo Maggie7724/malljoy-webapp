@@ -50,3 +50,7 @@ Status 可用：Planned / In Progress / Implemented - Awaiting Validation / Engi
 
 ## 无锡双商场导览 · feat/wuxi-guide
 需求来自项目方本次指示。Assumption：同页切换便于比较。采用独立规划演示，未接入实时定位。Windows，Node v24.15.0，npm.cmd run typecheck 和 npm.cmd run build 通过。Chrome 390×844 验证上海切换无锡、打开两点导航、刷新保留无锡、切回上海。用户价值 Not Tested。无锡 HTML SHA256 992142C7E39FC88D0F9239E7613CF46E389F7063AA8D5C767E48A8F969ABA795，GuidePage SHA256 B8208E9E8AFFCD93CFD9D7BF3E1E1DE7EEEE3FDB2B45ABC55BFB76EE6414F920。
+
+## 2026-12-15 · GitHub Pages 部署
+
+用户请求一键部署并明确选择最新上海／无锡版本。观察：线上 main 只有 README，Pages 显示说明文档；本地新版尚未集成。决策：在独立部署分支适配资源前缀与 hash 路由，经 PR 集成，使用 GitHub Actions 自动部署。未改变数据结构及模拟提示。验证：本机 typecheck/build 均通过；真人测试 Not Tested；公网部署结果后续追加。无用户研究假设或研究 Evidence ID。本次发布操作由当前会话授权，不创建 Tag。
