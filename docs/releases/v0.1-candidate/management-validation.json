@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-10",
+  "scope": "Management documents and local evidence preservation only",
+  "markdownFilesChecked": 17,
+  "localLinksChecked": 81,
+  "evidenceIds": [
+    "EVD-20261110-001",
+    "EVD-20261110-002",
+    "EVD-20261110-003",
+    "EVD-20261110-004",
+    "EVD-20261110-005",
+    "EVD-20261110-006",
+    "EVD-20261110-007"
+  ],
+  "sourceFilesUnchanged": 35,
+  "errors": [
+    {
+      "type": "broken-link",
+      "file": "docs\\releases\\v0.1-candidate\\RELEASE.md",
+      "href": "audit-2026-11-10-01/artifact-hashes.json"
+    }
+  ],
+  "status": "failed",
+  "browserRerun": "Not Tested",
+  "userTesting": "Not Tested"
+}

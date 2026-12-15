@@ -1,0 +1,29 @@
+test_actual_pending_batch (__main__.PipelineTests.test_actual_pending_batch) ... ok
+test_all_eight_models (__main__.PipelineTests.test_all_eight_models) ... ok
+test_authorized_review_path_fixture_only (__main__.PipelineTests.test_authorized_review_path_fixture_only) ... ok
+test_cli_refuses_overwrite (__main__.PipelineTests.test_cli_refuses_overwrite) ... ok
+test_conflicting_duplicate_not_silently_merged (__main__.PipelineTests.test_conflicting_duplicate_not_silently_merged) ... ok
+test_coordinates_unknown_remain_null (__main__.PipelineTests.test_coordinates_unknown_remain_null) ... ok
+test_current_sources_not_granted (__main__.PipelineTests.test_current_sources_not_granted) ... ok
+test_duplicate_id_rejected (__main__.PipelineTests.test_duplicate_id_rejected) ... ok
+test_empty_reviewed_is_valid (__main__.PipelineTests.test_empty_reviewed_is_valid) ... ok
+test_event_end_after_start (__main__.PipelineTests.test_event_end_after_start) ... ok
+test_expired_event_never_ongoing (__main__.PipelineTests.test_expired_event_never_ongoing) ... ok
+test_graph_cannot_invent_coordinates (__main__.PipelineTests.test_graph_cannot_invent_coordinates) ... ok
+test_identical_duplicates_removed (__main__.PipelineTests.test_identical_duplicates_removed) ... ok
+test_invalid_coordinates_rejected (__main__.PipelineTests.test_invalid_coordinates_rejected) ... ok
+test_invalid_date_rejected (__main__.PipelineTests.test_invalid_date_rejected) ... ok
+test_missing_field_rejected (__main__.PipelineTests.test_missing_field_rejected) ... ok
+test_missing_graph_endpoint_rejected (__main__.PipelineTests.test_missing_graph_endpoint_rejected) ... ok
+test_mock_and_history_are_not_active (__main__.PipelineTests.test_mock_and_history_are_not_active) ... ok
+test_mock_flag_cannot_be_disguised (__main__.PipelineTests.test_mock_flag_cannot_be_disguised) ... ok
+test_normalization (__main__.PipelineTests.test_normalization) ... ok
+test_pending_not_publishable (__main__.PipelineTests.test_pending_not_publishable) ... ok
+test_time_requires_timezone (__main__.PipelineTests.test_time_requires_timezone) ... ok
+test_unknown_event_never_ongoing (__main__.PipelineTests.test_unknown_event_never_ongoing) ... ok
+test_unregistered_url_rejected (__main__.PipelineTests.test_unregistered_url_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.112s
+
+OK

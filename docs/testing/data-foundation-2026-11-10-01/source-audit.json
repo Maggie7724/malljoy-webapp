@@ -1,0 +1,17 @@
+{
+  "auditDate": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "method": "Permission review only. No content harvested. No TLS bypass, proxy, login or internal API.",
+  "toolAttempt": "Web browsing tool returned connection failed; no HTTP result available.",
+  "robotsRequests": [
+    { "url": "https://www.superbrandmall.com/robots.txt", "httpStatus": null, "error": "The SSL connection could not be established, see inner exception.", "attempts": 1 },
+    { "url": "https://www.uniqlo.com/robots.txt", "httpStatus": null, "error": "The SSL connection could not be established, see inner exception.", "attempts": 1 }
+  ],
+  "sources": [
+    { "id": "superbrand-cn", "source_name": "上海正大广场中文官网", "source_url": "https://www.superbrandmall.com/cn", "data_category": "MallInformation / Store / Event", "access_method": "未读取内容；仅尝试同域 robots 审核", "robots_status": "unknown_tls_error", "terms_status": "unknown_not_read", "reuse_permission_status": "unknown", "last_checked": "2026-11-10", "automationAllowed": false, "publicationAllowed": false, "authorizationEvidence": null, "publicApiStatus": "not_confirmed", "notes": "robots 请求 TLS 失败，权限不明后停止；未读取首页或猜测条款/API 地址。" },
+    { "id": "superbrand-en", "source_name": "上海正大广场英文官网", "source_url": "https://www.superbrandmall.com/en", "data_category": "MallInformation / Store / Event", "access_method": "未读取内容；复用同域 robots 审核结果", "robots_status": "unknown_tls_error", "terms_status": "unknown_not_read", "reuse_permission_status": "unknown", "last_checked": "2026-11-10", "automationAllowed": false, "publicationAllowed": false, "authorizationEvidence": null, "publicApiStatus": "not_confirmed", "notes": "不重复请求同域 robots；同域其他页面也未采集。" },
+    { "id": "superbrand-contact", "source_name": "上海正大广场联系页", "source_url": "https://www.superbrandmall.com/cn/contact-us", "data_category": "MallInformation / TransportInformation", "access_method": "未读取内容；仅登记待核实出处", "robots_status": "unknown_tls_error", "terms_status": "unknown_not_read", "reuse_permission_status": "unknown", "last_checked": "2026-11-10", "automationAllowed": false, "publicationAllowed": false, "authorizationEvidence": null, "publicApiStatus": "not_confirmed", "notes": "地址、营业时间、地铁信息未能重新核实；无个人信息采集。" },
+    { "id": "superbrand-map", "source_name": "上海正大广场英文地图页", "source_url": "https://www.superbrandmall.com/en/map", "data_category": "Floor / Facility / RouteNode / RouteEdge", "access_method": "未读取或下载地图", "robots_status": "unknown_tls_error", "terms_status": "unknown_not_read", "reuse_permission_status": "unknown", "last_checked": "2026-11-10", "automationAllowed": false, "publicationAllowed": false, "authorizationEvidence": null, "publicApiStatus": "not_confirmed", "notes": "没有下载受版权保护的地图或探测内部接口；需地图和坐标使用授权。" },
+    { "id": "uniqlo-shop015", "source_name": "优衣库中国官方门店资料（用户指定 URL）", "source_url": "https://www.uniqlo.com/cn/shop/shop015.html", "data_category": "Store", "access_method": "未读取门店内容；仅尝试同域 robots 审核", "robots_status": "unknown_tls_error", "terms_status": "unknown_not_read", "reuse_permission_status": "unknown", "last_checked": "2026-11-10", "automationAllowed": false, "publicationAllowed": false, "authorizationEvidence": null, "publicApiStatus": "not_confirmed", "notes": "未确认该 URL 当前内容、门店名称或 B1F；不因 URL 看似官方而视为事实核验通过。" }
+  ]
+}

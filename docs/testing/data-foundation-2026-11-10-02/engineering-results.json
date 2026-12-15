@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-10",
+  "timezone": "Asia/Shanghai",
+  "pythonExitCode": 0,
+  "typecheckExitCode": 0,
+  "buildExitCode": 0,
+  "pythonTests": 24,
+  "sourceCollection": "No content collection",
+  "verified": 0,
+  "pending": 3,
+  "mock": 8,
+  "historical": 0,
+  "reviewed": 0
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "records": [
+    {
+      "kind": "MallInformation", "id": "candidate-superbrand-mall", "name": "正大广场", "category": "mall", "floor": null,
+      "sourceId": "superbrand-contact", "sourceUrl": "https://www.superbrandmall.com/cn/contact-us", "sourceType": "user_provided", "collectedAt": "2026-11-10", "verifiedAt": null, "verificationStatus": "pending", "isMock": false, "reviewedBy": null,
+      "address": null, "openingHours": null, "coordinates": null,
+      "claims": [ { "field": "address", "value": "上海市浦东新区陆家嘴西路168号" }, { "field": "openingHours", "value": "10:00-22:00" } ],
+      "notes": "用户提供的待核实线索，未读取官网核实；sourceUrl 是建议核验出处，不证明该页支持这些值。"
+    },
+    {
+      "kind": "TransportInformation", "id": "candidate-lujiazui-metro", "name": "陆家嘴地铁出行线索", "category": "metro", "floor": null,
+      "sourceId": "superbrand-contact", "sourceUrl": "https://www.superbrandmall.com/cn/contact-us", "sourceType": "user_provided", "collectedAt": "2026-11-10", "verifiedAt": null, "verificationStatus": "pending", "isMock": false, "reviewedBy": null,
+      "station": null, "line": null, "exit": null, "coordinates": null,
+      "claims": [ { "field": "line", "value": "2号线" }, { "field": "station", "value": "陆家嘴站" }, { "field": "exit", "value": "2号出口" } ],
+      "notes": "未核实可用出口、通行条件或入口距离；不生成路线。"
+    },
+    {
+      "kind": "Store", "id": "candidate-uniqlo-superbrand", "name": "优衣库正大广场店", "category": "服饰", "floor": null,
+      "sourceId": "uniqlo-shop015", "sourceUrl": "https://www.uniqlo.com/cn/shop/shop015.html", "sourceType": "user_provided", "collectedAt": "2026-11-10", "verifiedAt": null, "verificationStatus": "pending", "isMock": false, "reviewedBy": null,
+      "unit": null, "openingHours": null, "coordinates": null,
+      "claims": [ { "field": "floor", "value": "B1F" } ],
+      "notes": "名称及楼层均为用户提供的未核实线索；原始楼层声明只存 claims，正式 floor 保持 null。"
+    }
+  ]
+}
